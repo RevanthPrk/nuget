@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>RevanthAniketh</id>
+    <version>2.0.0</version>
+    <authors>Revanth Aniketh</authors>
+    <description>A demo NuGet package built by Revanth Aniketh 🚀</description>
+    <tags>demo nuget vueverse</tags>
+    <repository type="git" url="https://github.com/RevanthPrk/nuget" />
+    <dependencies>
+      <group targetFramework="net8.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Code\RevaAni\bin\Release\net8.0\RevaAni.dll" target="lib\net8.0\RevaAni.dll" />
+  </files>
+</package>

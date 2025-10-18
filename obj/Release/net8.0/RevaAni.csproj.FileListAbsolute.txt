@@ -1,0 +1,11 @@
+C:\Code\RevaAni\bin\Release\net8.0\RevaAni.deps.json
+C:\Code\RevaAni\bin\Release\net8.0\RevaAni.dll
+C:\Code\RevaAni\bin\Release\net8.0\RevaAni.pdb
+C:\Code\RevaAni\obj\Release\net8.0\RevaAni.GeneratedMSBuildEditorConfig.editorconfig
+C:\Code\RevaAni\obj\Release\net8.0\RevaAni.AssemblyInfoInputs.cache
+C:\Code\RevaAni\obj\Release\net8.0\RevaAni.AssemblyInfo.cs
+C:\Code\RevaAni\obj\Release\net8.0\RevaAni.csproj.CoreCompileInputs.cache
+C:\Code\RevaAni\obj\Release\net8.0\RevaAni.dll
+C:\Code\RevaAni\obj\Release\net8.0\refint\RevaAni.dll
+C:\Code\RevaAni\obj\Release\net8.0\RevaAni.pdb
+C:\Code\RevaAni\obj\Release\net8.0\ref\RevaAni.dll
